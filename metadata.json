@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة المبيعات",
+  "description": "تطبيق متكامل لإدارة زيارات المبيعات والمتابعة للعملاء، مصمم خصيصاً لمندوبي المبيعات في الميدان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
